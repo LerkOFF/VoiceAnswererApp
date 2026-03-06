@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Голосовой ответчик</string>
+    <string name="btn_listen">Слушать</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_server_url">Адрес сервера (VPS)</string>
+    <string name="settings_server_hint">Введите адрес вашего сервера, например https://ваш-сервер.ru:8000 (обязательно со слэшем в конце или он добавится сам).</string>
+    <string name="settings_save">Сохранить и выйти</string>
+    <string name="settings_check_server">Проверить сервер</string>
+    <string name="settings_check_loading">Проверка…</string>
+    <string name="settings_check_key">Проверка ключа</string>
+    <string name="settings_check_key_loading">Отправка запроса…</string>
+    <string name="settings_back">Назад без сохранения</string>
+    <string name="btn_journal">Журнал запросов</string>
+    <string name="journal_title">Журнал запросов</string>
+    <string name="journal_subtitle">Что отправлялось на сервер и какой был ответ.</string>
+    <string name="journal_clear">Очистить журнал</string>
+    <string name="journal_back">Назад</string>
+    <string name="journal_question_label">Вопрос:</string>
+    <string name="thinking_wait_tts">Подождите, я думаю.</string>
+</resources>
